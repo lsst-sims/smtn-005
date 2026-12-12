@@ -46,6 +46,8 @@ Cloud Statistics via All-Sky Camera For Rubin Observatory
    Feel free to delete this instructional comment.
 
 
+DOI: `doi:10.71929/rubin/17432291 <https://doi.org/10.71929/rubin/17432291>`_
+
 Introduction
 ============
 
